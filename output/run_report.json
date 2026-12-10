@@ -1,0 +1,30 @@
+{
+  "run_mode": "offline",
+  "total_messages": 200,
+  "draft_reply_count": 10,
+  "review_queue_size": 0,
+  "groq_requests_attempted": 0,
+  "groq_prompt_tokens_reported": 0,
+  "groq_completion_tokens_reported": 0,
+  "groq_model": "not_called",
+  "source_counts": {
+    "rules": 200
+  },
+  "llm_verify_sample_requested": 0,
+  "intent_counts": {
+    "price_question": 34,
+    "job_guarantee_question": 23,
+    "stop_messages": 33,
+    "certificate_not_received": 24,
+    "login_issue": 25,
+    "payment_failed": 19,
+    "refund_request": 26,
+    "course_access": 16
+  },
+  "runtime_seconds": 0.0109,
+  "measured_cost_usd_from_reported_usage": 0.0,
+  "pricing_usd_per_1m_input": 0.075,
+  "pricing_usd_per_1m_output": 0.3,
+  "accuracy_against_gold": "unmeasured: no gold labels supplied",
+  "note": "In offline mode, all results are rule-based; no Groq API calls made. Groq usage in other modes requires a live key and consent."
+}

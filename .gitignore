@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+output/audit_internal.csv
+output/review_queue.csv
